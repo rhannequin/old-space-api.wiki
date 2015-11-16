@@ -1,0 +1,1 @@
+Here will be description of `Planet` model, which stands for Solar System planets.
