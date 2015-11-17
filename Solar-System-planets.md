@@ -8,27 +8,27 @@ Name of the planet.
 
 ### `#date_of_discovery` (`String`)
 
-Name of the planet.
+Date of planet's discovery. Some are mentioned as `"Unknown"` because planets like Venus or Mars are known for thousands of years. This field has to be a `String`.
 
 ### `#discovered_by` (`String`)
 
-Name of the planet.
+People who discovered the planet. Might be `"Known by the Ancients"` for the same reasons as `#date_of_discovery`.
 
 ### `#orbit_size` (`Integer`)
 
-Name of the planet.
+Orbit size around the Sun, in km.
 
 ### `#mean_orbit_velocity` (`Float`)
 
-Name of the planet.
+Mean orbital speed around the Sun, in m/s.
 
 ### `#orbit_eccentricity` (`Float`)
 
-Name of the planet.
+Orbital eccentricity, determines the amount by which its orbit around another body deviates from a perfect circle.
 
 ### `#equatorial_inclination` (`Float`)
 
-Description.
+Angle between equatorial plane and orbital plane, in degree.
 
 ### `#equatorial_radius` (`Float`)
 
