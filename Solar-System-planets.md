@@ -32,44 +32,44 @@ Angle between equatorial plane and orbital plane, in degree.
 
 ### `#equatorial_radius` (`Float`)
 
-Description.
+Distance from the planet's center to the equator, in km.
 
 ### `#equatorial_circumference` (`Float`)
 
-Description.
+Circumference at the equator, in km.
 
 ### `#volume` (`Decimal`)
 
-Description.
+How much three-dimensional space the planet occupies, in km³.
 
 ### `#mass` (`Decimal`)
 
-Description.
+Mass, in kg.
 
 ### `#density` (`Float`)
 
-Description.
+Ratio of the mass of the planet to the volume of space it takes up, in g/cm³.
 
 ### `#surface_area` (`Integer`)
 
-Description.
+Surface area, in km².
 
 ### `#surface_gravity` (`Float`)
 
-Description.
+Gravitational acceleration experienced at the planet's surface, in m/s².
 
 ### `#escape_velocity` (`Integer`)
 
-Description.
+Speed an object needs to be travelling to break free of the planet, m/s.
 
 ### `#sidereal_rotation_period` (`Float`)
 
-Description.
+Time it takes to complete one revolution around its axis of rotation relative to the Sun, in hours.
 
 ### `#minimum_surface_temperature` (`Integer`)
 
-Description.
+Minimum temperature at the surface, in K. If equals `#maximum_surface_temperature`, the gap is not available.
 
 ### `#maximum_surface_temperature` (`Integer`)
 
-Description.
+Maximum temperature at the surface, in K. If equals `#minimum_surface_temperature`, the gap is not available.
